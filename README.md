@@ -21,7 +21,7 @@
 
 ## 👋 About Me
 
-I'm a **3rd-year B.Tech Artificial Intelligence & Machine Learning student** at **Infinity Management & Engineering College, Sagar**.
+I'm a **4rd-year B.Tech Artificial Intelligence & Machine Learning student** at **Infinity Management & Engineering College, Sagar**.
 
 I build practical AI systems and full-stack applications that turn technical ideas into usable products.
 
