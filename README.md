@@ -1,39 +1,40 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e7490&height=190&section=header&text=ANSH%20SEN&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Software%20Builder&descAlignY=62&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f3d4e,100:0e7490&height=220&section=header&text=ANSH%20SEN&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20DEVELOPER%20%7C%20INTELLIGENT%20SYSTEMS%20BUILDER&descAlignY=60&descSize=15&animation=fadeIn" width="100%"/>
+
+### Building intelligent systems. Turning ideas into real products.
 
 <br>
 
 <a href="https://github.com/Ansh-sen">
-  <img src="https://img.shields.io/badge/GitHub-Ansh--sen-0f172a?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/ansh-sen-4bb979299/">
-  <img src="https://img.shields.io/badge/LinkedIn-Ansh%20Sen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-Contact-0e7490?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
 
-<br>
+---
 
-<table>
-<tr>
-<td width="60%" valign="top">
+## 👨‍💻 About Me
 
-## 👋 About Me
+I'm **Ansh Sen**, a B.Tech Artificial Intelligence & Machine Learning student at **Infinity Management & Engineering College, Sagar, India**.
 
-I'm a **4rd-year B.Tech Artificial Intelligence & Machine Learning student** at **Infinity Management & Engineering College, Sagar**.
+I'm interested in building intelligent software systems that solve practical problems.
 
-I build practical AI systems and full-stack applications that turn technical ideas into usable products.
+My work combines machine learning, computer vision, backend engineering, and full-stack development. I enjoy taking ideas beyond prototypes and developing them into functional applications.
 
-</td>
+**Currently focused on:**
 
-<td width="40%" align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,react,ts,nodejs,mysql,aws,git,linux" width="280">
-
-</td>
-</tr>
-</table>
+- Building AI-powered applications and intelligent systems.
+- Developing explainable machine learning solutions.
+- Engineering scalable backend architectures.
+- Exploring AI agents and intelligent automation.
+- Turning real-world problems into usable software products.
 
 ---
 
@@ -41,90 +42,78 @@ I build practical AI systems and full-stack applications that turn technical ide
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
-<h3>🧬 GradVision</h3>
+### 🎓 PrepDesk
+**AI-Powered Learning & Assessment Platform**
 
-<p>
-Explainable AI for breast histopathology image analysis using deep learning and Grad-CAM.
-</p>
+An educational platform designed to transform previous-year question papers into interactive practice and examination experiences.
 
-<p>
-<b>Stack</b><br>
-Python · TensorFlow · MobileNetV2 · OpenCV · Grad-CAM · AWS Bedrock
-</p>
+- PDF question extraction and processing.
+- Automated answer-key management.
+- Practice and examination engines.
+- Student performance analytics.
+- Teacher and institute management.
+
+**Focus:** EdTech · AI · Backend Engineering
+
+</td>
+<td width="50%" valign="top">
+
+### 🧬 GradVision
+**Explainable AI for Medical Imaging**
+
+A deep learning application for breast histopathology image classification.
+
+- Benign and malignant classification.
+- MobileNetV2 architecture.
+- Grad-CAM visual explanations.
+- Explainable AI integration.
+- AWS Bedrock integration.
+
+**Stack:** Python · TensorFlow · OpenCV · Grad-CAM
 
 <a href="https://github.com/Ansh-sen/breast-cancer-GradVision">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-0e7490?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/Explore%20Project-0e7490?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
-<h3>🎓 CampusNotes</h3>
+### 📚 CampusNotes
+**Student Learning & Resource Marketplace**
 
-<p>
-A student-focused marketplace for sharing, buying and selling academic resources and services.
-</p>
+A student-focused platform for sharing academic resources and educational services.
 
-<p>
-<b>Stack</b><br>
-React · TypeScript · Node.js · Socket.io · MySQL · AWS
-</p>
+- Student-oriented marketplace.
+- Academic resource sharing.
+- Educational service discovery.
+- User authentication.
+- Full-stack application architecture.
+
+**Stack:** React · TypeScript · Node.js · Supabase
 
 <a href="https://github.com/Ansh-sen/CampusNotes">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-0e7490?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/Explore%20Project-0e7490?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
+<td width="50%" valign="top">
 
-</tr>
-</table>
+### 🔗 TAP TRUST
+**NFC & QR-Based Digital Identity**
 
----
+A concept focused on connecting physical products and businesses to digital experiences.
 
-## 🧠 Technical Focus
+- NFC and QR-based access.
+- Digital business profiles.
+- Centralized profile management.
+- Contact and social link integration.
 
-<table>
-<tr>
-<td valign="top" width="33%">
-
-### AI / ML
-
-🐍 Python  
-🧠 TensorFlow  
-🔥 PyTorch  
-👁️ Computer Vision  
-📊 NumPy / Pandas  
-🔥 Grad-CAM
-
-</td>
-
-<td valign="top" width="33%">
-
-### Development
-
-⚛️ React  
-📘 TypeScript  
-🟨 JavaScript  
-🟢 Node.js  
-🗄️ MySQL  
-🔌 REST APIs
-
-</td>
-
-<td valign="top" width="33%">
-
-### Cloud / Tools
-
-☁️ AWS  
-🐙 Git / GitHub  
-🐧 Linux  
-💻 VS Code  
-🔧 API Development  
-🚀 Deployment
+**Focus:** Product Engineering · NFC · Web Applications
 
 </td>
 </tr>
@@ -132,15 +121,84 @@ React · TypeScript · Node.js · Socket.io · MySQL · AWS
 
 ---
 
-## 🔭 What I'm Building Toward
+## 🛠️ Technical Stack
+
+### Artificial Intelligence & Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv"/>
+</p>
+
+`Computer Vision` · `Deep Learning` · `Grad-CAM` · `NumPy` · `Pandas`
+
+### Software & Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,fastapi,html,css"/>
+</p>
+
+`REST APIs` · `Authentication` · `Full-Stack Development` · `Backend Architecture`
+
+### Databases, Cloud & Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,aws,docker,git,github,linux,vscode"/>
+</p>
+
+`Database Design` · `AWS Bedrock` · `Docker` · `Linux` · `Git`
+
+---
+
+## 🎯 Current Engineering Focus
 
 ```text
-AI / ML
-   ↓
-Computer Vision + Intelligent Systems
-   ↓
-Real-world Applications
-   ↓
-Full-stack Integration
-   ↓
-Cloud Deployment
+Artificial Intelligence & Machine Learning
+                  │
+                  ▼
+       Intelligent Applications
+                  │
+                  ▼
+       Backend & System Design
+                  │
+                  ▼
+       Full-Stack Integration
+                  │
+                  ▼
+       Deployment & Scalability
+```
+
+I'm particularly interested in the intersection of AI engineering, intelligent automation, and practical software products.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ansh-sen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansh-sen&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ansh-sen&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Build Something Meaningful.
+
+Interested in AI/ML, intelligent systems, and collaborative engineering.
+
+<a href="https://github.com/Ansh-sen">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,100:020617&height=100&section=footer"/>
+
+</div>
